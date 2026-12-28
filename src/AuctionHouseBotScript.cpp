@@ -5,6 +5,7 @@
 #include "Chat.h"
 #include "ScriptMgr.h"
 #include "AuctionHouseBot.h"
+#include "Config.h"
 #include "Log.h"
 #include "Mail.h"
 #include "Player.h"

@@ -24,6 +24,7 @@
 #include "AuctionHouseSearcher.h"
 #include "Config.h"
 #include "Player.h"
+#include "WorldConfig.h"
 #include "WorldSession.h"
 #include "DatabaseEnv.h"
 #include "ItemTemplate.h"
