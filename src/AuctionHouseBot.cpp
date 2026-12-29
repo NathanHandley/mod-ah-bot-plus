@@ -23,6 +23,7 @@
 #include "AuctionHouseBot.h"
 #include "AuctionHouseSearcher.h"
 #include "Config.h"
+#include "DBCStores.h"
 #include "Player.h"
 #include "WorldConfig.h"
 #include "WorldSession.h"
@@ -30,6 +31,7 @@
 #include "ItemTemplate.h"
 #include "SharedDefines.h"
 #include "SpellMgr.h"
+#include "SpellInfo.h"
 #include <cmath>
 
 #include <set>
