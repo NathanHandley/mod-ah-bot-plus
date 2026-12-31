@@ -25,6 +25,7 @@
 #include "Config.h"
 #include "DBCStores.h"
 #include "Player.h"
+#include "World.h"
 #include "WorldConfig.h"
 #include "WorldSession.h"
 #include "DatabaseEnv.h"
